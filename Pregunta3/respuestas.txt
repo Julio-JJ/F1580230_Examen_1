@@ -1,0 +1,29 @@
+CPU             :Es el cerebro del microcontrolador. Ejecuta las instrucciones del programa, realiza operaciones aritméticas y lógicas, 
+                 y controla el funcionamiento de todos los demás bloques.
+Memoria Flash   : Donde se almacena el programa (el código). Conserva la información aunque se apague la alimentación.
+Memoria RAM     : Memoria volátil de trabajo. Guarda temporalmente los datos y variables mientras el programa se ejecuta. Se borra al apagar el dispositivo.
+GPIO            :Pines de entrada/salida de propósito general. Permiten al microcontrolador leer señales externas (sensores, botones) o enviar señales (LEDs, actuadores).
+ADC	            :Convertidor Analógico-Digital. Transforma señales analógicas (voltajes continuos) en valores digitales que la CPU puede procesar.
+UART            :Módulo de comunicación serial. Permite el intercambio de datos entre el microcontrolador y otros dispositivos, como una computadora.
+Timers          :Temporizadores/contadores. Miden intervalos de tiempo, generan retardos, cuentan eventos y producen señales PWM.
+Clock           :Genera la señal de reloj que sincroniza y marca el ritmo de funcionamiento de todo el microcontrolador.
+
+
+¿Cuál es la principal diferencia entre la memoria Flash y la memoria RAM?
+
+La memoria Flash es no volátil: conserva su contenido aunque se corte la 
+alimentación, y en ella se guarda el programa. La memoria RAM es volátil: pierde su contenido al apagarse, 
+y se usa para almacenar temporalmente los datos y variables durante la ejecución.
+
+¿Cuál es la función del ADC dentro de un microcontrolador?
+El ADC (Convertidor Analógico-Digital) convierte señales analógicas, como el voltaje que entrega un sensor, en un valor digital 
+que la CPU puede leer y procesar, ya que el microcontrolador solo trabaja internamente con datos digitales.
+
+¿Qué bloque del microcontrolador permite la comunicación serial con una computadora?
+
+El bloque UART, que gestiona la transmisión y recepción de datos en forma serial entre el microcontrolador y la computadora.
+
+¿Qué bloque utilizaría para controlar el encendido y apagado de un LED? Justifique brevemente su respuesta.
+
+Usaría un pin GPIO (de un puerto como PORT B, C o D), configurado como salida. Al escribir un nivel alto (1) en el pin, el LED 
+se enciende, y al escribir un nivel bajo (0), se apaga. El GPIO es el bloque diseñado para enviar señales digitales de salida hacia dispositivos externos como un LED.
